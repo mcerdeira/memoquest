@@ -1,0 +1,104 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/AmuletFx.gd" id="r1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_revive_1_spr.png" id="r2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_revive_2_spr.png" id="r3"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_vision_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_vision_2_spr.png" id="r5"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_greed_1_spr.png" id="a0_1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_greed_2_spr.png" id="a0_2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_thorns_1_spr.png" id="a1_1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_thorns_2_spr.png" id="a1_2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_smith_1_spr.png" id="a2_1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_smith_2_spr.png" id="a2_2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_memory_1_spr.png" id="a3_1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_memory_2_spr.png" id="a3_2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_heart_1_spr.png" id="a4_1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_heart_2_spr.png" id="a4_2"]
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("a0_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("a0_2")
+}],
+"loop": 1,
+"name": &"greed",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("a1_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("a1_2")
+}],
+"loop": 1,
+"name": &"thorns",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("a2_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("a2_2")
+}],
+"loop": 1,
+"name": &"smith",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("a3_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("a3_2")
+}],
+"loop": 1,
+"name": &"memory",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("a4_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("a4_2")
+}],
+"loop": 1,
+"name": &"heart",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r3")
+}],
+"loop": 1,
+"name": &"revive",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r5")
+}],
+"loop": 1,
+"name": &"vision",
+"speed": 2.0
+}]
+
+[node name="AmuletFx" type="Node2D"]
+script = ExtResource("r1")
+
+[node name="sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SF")
+animation = &"revive"

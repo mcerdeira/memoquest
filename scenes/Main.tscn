@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://boqeptjqc2u35"]
+
+[ext_resource type="Script" uid="uid://iunsgpvivxb4" path="res://scripts/Main.gd" id="r1"]
+[ext_resource type="PackedScene" path="res://scenes/Board.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://scenes/Hud.tscn" id="r3"]
+[ext_resource type="Texture2D" uid="uid://c15tbrhn65uq8" path="res://sprites/background/background_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" uid="uid://dk5muvl05wkhi" path="res://sprites/torch/torch_1_spr.png" id="r5"]
+[ext_resource type="Texture2D" uid="uid://c7tev8oiado8v" path="res://sprites/torch/torch_2_spr.png" id="r6"]
+[ext_resource type="Texture2D" uid="uid://fe6hiu5cure3" path="res://sprites/torch/torch_3_spr.png" id="r7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="Main" type="Node2D" unique_id=1670192662]
+script = ExtResource("r1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1769674436]
+position = Vector2(320, 180)
+
+[node name="background" type="AnimatedSprite2D" parent="." unique_id=1365469466]
+position = Vector2(320, 180)
+sprite_frames = SubResource("SpriteFrames_1")
+
+[node name="torch_1" type="AnimatedSprite2D" parent="." unique_id=1000916553]
+position = Vector2(516, 180)
+sprite_frames = SubResource("SpriteFrames_2")
+autoplay = "default"
+
+[node name="torch_2" type="AnimatedSprite2D" parent="." unique_id=594404175]
+position = Vector2(618, 180)
+sprite_frames = SubResource("SpriteFrames_2")
+autoplay = "default"
+
+[node name="Board" parent="." unique_id=668310414 instance=ExtResource("r2")]
+position = Vector2(320, 180)
+
+[node name="Hud" parent="." unique_id=2078604392 instance=ExtResource("r3")]

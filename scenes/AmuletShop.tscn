@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/AmuletShop.gd" id="r1"]
+[ext_resource type="FontFile" path="res://fonts/prstartk.ttf" id="r2"]
+[ext_resource type="PackedScene" path="res://scenes/AmuletOffer.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://scenes/Continue.tscn" id="r4"]
+
+
+[node name="AmuletShop" type="Control"]
+offset_right = 640
+offset_bottom = 360
+mouse_filter = 2
+script = ExtResource("r1")
+
+[node name="shade" type="ColorRect" parent="."]
+offset_left = 147
+offset_top = 40
+offset_right = 493
+offset_bottom = 320
+color = Color(0.05, 0.03, 0.08, 0.95)
+mouse_filter = 2
+
+[node name="title" type="Label" parent="."]
+offset_left = 147
+offset_top = 56
+offset_right = 493
+offset_bottom = 74
+theme_override_colors/font_color = Color(1, 0.87, 0, 1)
+theme_override_fonts/font = ExtResource("r2")
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+mouse_filter = 2
+theme_override_constants/line_spacing = 3
+text = "AMULETOS"
+[node name="subtitle" type="Label" parent="."]
+offset_left = 147
+offset_top = 82
+offset_right = 493
+offset_bottom = 92
+theme_override_colors/font_color = Color(1, 0.905, 0.77, 1)
+theme_override_fonts/font = ExtResource("r2")
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+mouse_filter = 2
+theme_override_constants/line_spacing = 3
+text = "Un mercader te los ofrece"
+[node name="offer_1" parent="." instance=ExtResource("r3")]
+position = Vector2(240, 188)
+
+[node name="offer_2" parent="." instance=ExtResource("r3")]
+position = Vector2(400, 188)
+
+[node name="continue" parent="." instance=ExtResource("r4")]
+position = Vector2(320, 298)

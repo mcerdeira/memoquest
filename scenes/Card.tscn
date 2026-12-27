@@ -1,0 +1,301 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/Card.gd" id="r1"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_back_1_spr.png" id="r2"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_back_hover_1_spr.png" id="r3"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_enemy_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_front_1_spr.png" id="r5"]
+[ext_resource type="Texture2D" path="res://sprites/death/death_1_spr.png" id="r6"]
+[ext_resource type="Texture2D" path="res://sprites/death/death_2_spr.png" id="r7"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_awake_1_spr.png" id="r8"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_awake_2_spr.png" id="r9"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_sleep_1_spr.png" id="r10"]
+[ext_resource type="Texture2D" path="res://sprites/dragon/dragon_sleep_2_spr.png" id="r11"]
+[ext_resource type="Texture2D" path="res://sprites/gold/gold_1_spr.png" id="r12"]
+[ext_resource type="Texture2D" path="res://sprites/gold/gold_2_spr.png" id="r13"]
+[ext_resource type="Texture2D" path="res://sprites/ogre/ogre_1_spr.png" id="r14"]
+[ext_resource type="Texture2D" path="res://sprites/ogre/ogre_2_spr.png" id="r15"]
+[ext_resource type="Texture2D" path="res://sprites/potion/potion_1_spr.png" id="r16"]
+[ext_resource type="Texture2D" path="res://sprites/potion/potion_2_spr.png" id="r17"]
+[ext_resource type="Texture2D" path="res://sprites/rat/rat_1_spr.png" id="r18"]
+[ext_resource type="Texture2D" path="res://sprites/rat/rat_2_spr.png" id="r19"]
+[ext_resource type="Texture2D" path="res://sprites/shield/shield_1_spr.png" id="r20"]
+[ext_resource type="Texture2D" path="res://sprites/shield/shield_2_spr.png" id="r21"]
+[ext_resource type="Texture2D" path="res://sprites/slime/slime_1_spr.png" id="r22"]
+[ext_resource type="Texture2D" path="res://sprites/slime/slime_2_spr.png" id="r23"]
+[ext_resource type="Texture2D" path="res://sprites/sword/sword_1_spr.png" id="r24"]
+[ext_resource type="Texture2D" path="res://sprites/sword/sword_2_spr.png" id="r25"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_badge_1_spr.png" id="r26"]
+[ext_resource type="FontFile" path="res://fonts/prstartk.ttf" id="r27"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_back_enemy_1_spr.png" id="r28"]
+[ext_resource type="Texture2D" path="res://sprites/card/card_back_enemy_hover_1_spr.png" id="r29"]
+[ext_resource type="Texture2D" path="res://sprites/mimic/mimic_1_spr.png" id="emimic1"]
+[ext_resource type="Texture2D" path="res://sprites/mimic/mimic_2_spr.png" id="emimic2"]
+[ext_resource type="Texture2D" path="res://sprites/ghost/ghost_1_spr.png" id="eghost1"]
+[ext_resource type="Texture2D" path="res://sprites/ghost/ghost_2_spr.png" id="eghost2"]
+[ext_resource type="Texture2D" path="res://sprites/witch/witch_1_spr.png" id="ewitch1"]
+[ext_resource type="Texture2D" path="res://sprites/witch/witch_2_spr.png" id="ewitch2"]
+[ext_resource type="Texture2D" path="res://sprites/necro/necro_1_spr.png" id="enecro1"]
+[ext_resource type="Texture2D" path="res://sprites/necro/necro_2_spr.png" id="enecro2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r28")
+}],
+"loop": 1,
+"name": &"back_enemy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r29")
+}],
+"loop": 1,
+"name": &"back_enemy_hover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}],
+"loop": 1,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r3")
+}],
+"loop": 1,
+"name": &"back_hover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}],
+"loop": 1,
+"name": &"enemy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r5")
+}],
+"loop": 1,
+"name": &"front",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("emimic1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("emimic2")
+}],
+"loop": 1,
+"name": &"mimic",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("eghost1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("eghost2")
+}],
+"loop": 1,
+"name": &"ghost",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("ewitch1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("ewitch2")
+}],
+"loop": 1,
+"name": &"witch",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("enecro1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("enecro2")
+}],
+"loop": 1,
+"name": &"necro",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r7")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r9")
+}],
+"loop": 1,
+"name": &"dragon_awake",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r11")
+}],
+"loop": 1,
+"name": &"dragon_sleep",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r13")
+}],
+"loop": 1,
+"name": &"gold",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r15")
+}],
+"loop": 1,
+"name": &"ogre",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r17")
+}],
+"loop": 1,
+"name": &"potion",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r19")
+}],
+"loop": 1,
+"name": &"rat",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r21")
+}],
+"loop": 1,
+"name": &"shield",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r23")
+}],
+"loop": 1,
+"name": &"slime",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r25")
+}],
+"loop": 1,
+"name": &"sword",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(66, 66)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r26")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Card" type="Area2D"]
+script = ExtResource("r1")
+
+[node name="collider" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")
+
+[node name="pivot" type="Node2D" parent="."]
+
+[node name="flipper" type="Node2D" parent="pivot"]
+
+[node name="frame" type="AnimatedSprite2D" parent="pivot/flipper"]
+sprite_frames = SubResource("SpriteFrames_1")
+animation = &"back"
+
+[node name="icon" type="AnimatedSprite2D" parent="pivot/flipper"]
+visible = false
+sprite_frames = SubResource("SpriteFrames_2")
+animation = &"slime"
+
+[node name="damage" type="Node2D" parent="pivot/flipper"]
+visible = false
+position = Vector2(14, 22)
+
+[node name="badge" type="AnimatedSprite2D" parent="pivot/flipper/damage"]
+sprite_frames = SubResource("SpriteFrames_4")
+
+[node name="label" type="Label" parent="pivot/flipper/damage"]
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 14.0
+offset_bottom = 4.0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("r27")
+theme_override_font_sizes/font_size = 8
+text = "-1"
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

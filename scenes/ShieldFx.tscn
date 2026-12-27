@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ShieldFx.gd" id="r1"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_guard_1_spr.png" id="r2"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_guard_2_spr.png" id="r3"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_break_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_break_2_spr.png" id="r5"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_break_3_spr.png" id="r6"]
+[ext_resource type="Texture2D" path="res://sprites/armor/armor_break_4_spr.png" id="r7"]
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r3")
+}],
+"loop": 1,
+"name": &"guard",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r7")
+}],
+"loop": 0,
+"name": &"break",
+"speed": 11.0
+}]
+
+[node name="ShieldFx" type="Node2D"]
+script = ExtResource("r1")
+
+[node name="sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SF")
+animation = &"guard"
+autoplay = "guard"

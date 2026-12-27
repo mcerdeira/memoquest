@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/SwordFx.gd" id="r1"]
+[ext_resource type="Texture2D" path="res://sprites/power/power_sword_1_spr.png" id="r2"]
+[ext_resource type="Texture2D" path="res://sprites/power/power_sword_2_spr.png" id="r3"]
+[ext_resource type="Texture2D" path="res://sprites/slash/slash_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" path="res://sprites/slash/slash_2_spr.png" id="r5"]
+[ext_resource type="Texture2D" path="res://sprites/slash/slash_3_spr.png" id="r6"]
+[ext_resource type="Texture2D" path="res://sprites/slash/slash_4_spr.png" id="r7"]
+
+[sub_resource type="SpriteFrames" id="SF1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("r7")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 16.0
+}]
+
+[node name="SwordFx" type="Node2D"]
+script = ExtResource("r1")
+
+[node name="pivot" type="Node2D" parent="."]
+
+[node name="sprite" type="AnimatedSprite2D" parent="pivot"]
+position = Vector2(20, -20)
+sprite_frames = SubResource("SF1")
+autoplay = "default"
+
+[node name="slash" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SF2")

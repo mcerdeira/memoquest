@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/AmuletIcon.gd" id="r1"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_revive_small_1_spr.png" id="r2"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_vision_small_1_spr.png" id="r3"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_greed_small_1_spr.png" id="r4"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_thorns_small_1_spr.png" id="r5"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_smith_small_1_spr.png" id="r6"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_memory_small_1_spr.png" id="r7"]
+[ext_resource type="Texture2D" path="res://sprites/amulet/amulet_heart_small_1_spr.png" id="r8"]
+
+[sub_resource type="SpriteFrames" id="SF"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r2")
+}],
+"loop": 1,
+"name": &"revive",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r3")
+}],
+"loop": 1,
+"name": &"vision",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r4")
+}],
+"loop": 1,
+"name": &"greed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r5")
+}],
+"loop": 1,
+"name": &"thorns",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r6")
+}],
+"loop": 1,
+"name": &"smith",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r7")
+}],
+"loop": 1,
+"name": &"memory",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("r8")
+}],
+"loop": 1,
+"name": &"heart",
+"speed": 5.0
+}]
+
+[node name="AmuletIcon" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SF")
+animation = &"revive"
+script = ExtResource("r1")

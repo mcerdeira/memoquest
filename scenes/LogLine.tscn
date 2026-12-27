@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/LogLine.gd" id="r1"]
+[ext_resource type="FontFile" path="res://fonts/prstartk.ttf" id="r2"]
+
+[node name="LogLine" type="Label"]
+custom_minimum_size = Vector2(82, 0)
+theme_override_colors/font_color = Color(1, 0.905, 0.77, 1)
+theme_override_fonts/font = ExtResource("r2")
+theme_override_font_sizes/font_size = 8
+theme_override_constants/line_spacing = 3
+horizontal_alignment = 1
+autowrap_mode = 2
+mouse_filter = 2
+script = ExtResource("r1")
