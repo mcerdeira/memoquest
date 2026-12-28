@@ -15,7 +15,7 @@ const ROWS := 5
 const CELL := 68          # tamaño de carta (64) + separacion
 
 const START_LIFE := 5
-const LAST_FLOOR := 30  # al pasarlo termina el juego
+const LAST_FLOOR := 18  # al pasarlo termina el juego
 const MAX_FLEES := 3  # huidas para toda la partida
 const SHIELD_BLOCK := 1  # daño que frena un escudo
 const ARMOR_GAIN := 3     # vida extra que da escudo + escudo
@@ -35,7 +35,7 @@ const REWARD_GOLD_PER_FLOOR := 10
 
 ## Amuletos: se ofrecen al salir de cada piso multiplo de AMULET_FLOORS. El
 ## precio es por piso, porque mas abajo llegás con mas oro.
-const AMULET_FLOORS := 5
+const AMULET_FLOORS := 3
 const MAX_HEARTS := 3  # cuantas veces se puede comprar el de corazon
 const AMULET_PRICE_PER_FLOOR := {
 	Amulet.REVIVE: 60,

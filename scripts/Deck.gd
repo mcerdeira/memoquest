@@ -8,12 +8,12 @@ const T := Global.CardType
 # El oro saca enemigos sin costo: si sobra, el tablero es demasiado facil
 const MAX_GOLD := 6
 # Dificultad: enemigos ademas de los 5 fijos (2 dragones, slime, rata y ogro)
-const FLOORS_PER_ENEMY := 5  # cada cuantos pisos se suma uno (el maximo llega cerca del 26)
+const FLOORS_PER_ENEMY := 3  # cada cuantos pisos se suma uno (el maximo llega cerca del 16)
 const MAX_EXTRA_ENEMIES := 6
 ## Cuantos puede haber de cada uno, y desde que piso aparecen los especiales (al
 ## menos uno de cada tipo ya desbloqueado, ocupando el lugar de un enemigo extra)
 const MAX_PER_ENEMY := { T.SLIME: 3, T.RAT: 3, T.OGRE: 3, T.MIMIC: 2, T.GHOST: 2, T.WITCH: 1, T.NECRO: 1 }
-const FIRST_FLOOR := { T.MIMIC: 6, T.GHOST: 11, T.WITCH: 16, T.NECRO: 21 }
+const FIRST_FLOOR := { T.MIMIC: 4, T.GHOST: 7, T.WITCH: 10, T.NECRO: 13 }
 
 # El fantasma pega 1 pero atraviesa escudos: en el buscador va con este valor
 const GHOST_HIT := 0

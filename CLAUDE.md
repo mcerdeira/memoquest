@@ -17,10 +17,10 @@ Solo tiene que haber 1 pareja de Dragones, el resto de los enemigos puede haber 
   - Rata (2 de vida)
   - Ogro (3 de vida)
   - Dragon (5 de vida)
-  - Mímico (2 de vida, desde el piso 6)
-  - Fantasma (1 de vida, desde el piso 11)
-  - Bruja (3 de vida, desde el piso 16)
-  - Nigromante (4 de vida, desde el piso 21)
+  - Mímico (2 de vida, desde el piso 4)
+  - Fantasma (1 de vida, desde el piso 7)
+  - Bruja (3 de vida, desde el piso 10)
+  - Nigromante (4 de vida, desde el piso 13)
 - Espada
 - Pocion
 - Escudo
@@ -65,7 +65,7 @@ Se paga con oro y se puede usar en cualquier momento del turno. Cada precio sube
 - Ojo: espía una carta y la vuelve a tapar. Cuesta 20 y sube de a 20. Se cobra al elegir la carta (otro click en el ojo lo cancela gratis). No cuenta como levantarla: no activa efectos ni despierta al dragón.
 
 ### Amuletos
-Al salir de los pisos 5, 10, 15, 20 y 25 (ganando o huyendo) aparece un mercader que ofrece 2 amuletos al azar entre los que todavía te sirven. Se pueden comprar los dos si alcanza el oro. El precio es un valor fijo multiplicado por el número de piso. Se representan como collares, cada uno con su cadena y su dije.
+Al salir de los pisos 3, 6, 9, 12 y 15 (ganando o huyendo) aparece un mercader que ofrece 2 amuletos al azar entre los que todavía te sirven. Se pueden comprar los dos si alcanza el oro. El precio es un valor fijo multiplicado por el número de piso. Se representan como collares, cada uno con su cadena y su dije.
 - Vida (60 x piso): si morís, revivís con la mitad de la vida máxima (redondeada para arriba) y la jugada sigue. Se gasta al usarse y se puede volver a comprar.
 - Visión (80 x piso): las cartas de enemigos tapadas tienen el dorso rojo.
 - Codicioso (40 x piso): los enemigos que matás dan el doble de oro.
@@ -83,7 +83,7 @@ Los mensajes de la derecha se acumulan durante el turno (el último resaltado, l
 - El juego nunca se resuelve solo: mientras queden enemigos hay que seguir destapando y te atacan normalmente, aunque ya no tengas con qué defenderte.
 - Último enemigo: si es la única carta que queda no hay con qué hacer pareja, así que al destaparlo ataca solo y se va (la espada fuerte lo mata antes; un dragón dormido se tapa y queda despierto).
 - Huir: hay 3 huidas para toda la partida. Cada una baja al piso siguiente sin premio y sin otro costo. Se puede usar en cualquier momento del turno. Sin huidas no se puede huir, y del último piso tampoco.
-- Final: el juego termina al limpiar el piso 30 (`Global.LAST_FLOOR`). En vez de premio sale la pantalla "SOS EL MEMOQUEST" (`Ending.tscn`) con las estadísticas de la partida (`Global.stats`), y un click empieza otra.
+- Final: el juego termina al limpiar el piso 18 (`Global.LAST_FLOOR`). En vez de premio sale la pantalla "SOS EL MEMOQUEST" (`Ending.tscn`) con las estadísticas de la partida (`Global.stats`), y un click empieza otra.
 - Premio: si limpiás el piso (no quedan enemigos) elegís 1 de 2 premios al azar, siempre distintos:
   - Oro: 50 + 10 por número de piso (60 en el piso 1, 70 en el 2...).
   - +3 escudos de vida extra.
